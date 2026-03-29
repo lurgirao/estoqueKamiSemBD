@@ -1,0 +1,16 @@
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\bin\Debug\net8.0-windows\EstoqueKamiKami.exe
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\bin\Debug\net8.0-windows\EstoqueKamiKami.deps.json
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\bin\Debug\net8.0-windows\EstoqueKamiKami.runtimeconfig.json
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\bin\Debug\net8.0-windows\EstoqueKamiKami.dll
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\bin\Debug\net8.0-windows\EstoqueKamiKami.pdb
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.csproj.GenerateResource.cache
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.AssemblyInfoInputs.cache
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.AssemblyInfo.cs
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.dll
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\refint\EstoqueKamiKami.dll
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.pdb
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.genruntimeconfig.cache
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\ref\EstoqueKamiKami.dll
+C:\Users\Pichau\source\repos\EstoqueKamiKami\EstoqueKamiKami\obj\Debug\net8.0-windows\EstoqueKamiKami.Form1.resources
